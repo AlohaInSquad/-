@@ -1,31 +1,20 @@
 {
-	"schemaVersion": 1,
-	"id": "dotaitems",
-	"version": "${version}",
-	"name": "Dotaitems",
-	"description": "This is an example description! Tell everyone what your mod is about!",
-	"authors": [
-		"Me!"
-	],
-	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
-	},
-	"license": "CC0-1.0",
-	"icon": "assets/dotaitems/icon.png",
-	"environment": "*",
-	"entrypoints": {
-		"main": [
-			"com.example.dotaitems.Dotaitems"
-		]
-	},
-	"mixins": [
-		"dotaitems.mixins.json"
-	],
-	"depends": {
-		"fabricloader": ">=0.20.1",
-		"minecraft": "~1.20.1",
-		"java": ">=17",
-		"fabric-api": "*"
-	}
+  "schemaVersion": 1,
+  "id": "dotaitems",
+  "version": "1.0.0",
+  "name": "Dota Items",
+  "description": "Предметы из Dota 2: Force Staff, Black King Bar, Manta Style.",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.dotaitems.DotaItemsMod"],
+    "client": ["com.example.dotaitems.client.DotaItemsModClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
 }

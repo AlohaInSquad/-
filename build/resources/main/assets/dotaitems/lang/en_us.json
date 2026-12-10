@@ -1,0 +1,9 @@
+{
+  "item.dotaitems.force_staff": "Force Staff",
+  "item.dotaitems.black_king_bar": "Black King Bar",
+  "item.dotaitems.manta_style": "Manta Style",
+  "entity.dotaitems.illusion": "Illusion",
+  "item.dotaitems.force_staff.tooltip": "Active: pushes you forward. CD 10s.",
+  "item.dotaitems.black_king_bar.tooltip": "Active: magic protection for 8s. CD 60s.",
+  "item.dotaitems.manta_style.tooltip": "Active: dispels debuffs, creates 2 illusions for 30s. CD 45s."
+}

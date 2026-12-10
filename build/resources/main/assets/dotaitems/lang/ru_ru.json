@@ -1,0 +1,9 @@
+{
+  "item.dotaitems.force_staff": "Force Staff",
+  "item.dotaitems.black_king_bar": "Black King Bar",
+  "item.dotaitems.manta_style": "Manta Style",
+  "entity.dotaitems.illusion": "Иллюзия",
+  "item.dotaitems.force_staff.tooltip": "Активное: толкает тебя вперёд. КД 10 сек.",
+  "item.dotaitems.black_king_bar.tooltip": "Активное: защита от магии на 8 сек. КД 60 сек.",
+  "item.dotaitems.manta_style.tooltip": "Активное: снимает дебаффы, создаёт 2 иллюзии на 30 сек. КД 45 сек."
+}
